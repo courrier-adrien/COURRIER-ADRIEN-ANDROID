@@ -10,4 +10,8 @@ L'appli peut copier vos comptes depuis [COURRIER pour Windows](https://github.co
 
 [Politique de confidentialité](https://courrier-adrien.github.io/courrier/confidentialite-android.html)
 
-**English:** free multi-account email app for Android, without ads or trackers, available in English and French. [User guide](https://courrier-adrien.github.io/courrier/mode-emploi-android-en.html) · [Privacy policy](https://courrier-adrien.github.io/courrier/confidentialite-android-en.html)
+## Contact
+
+Vous aimeriez une évolution, ou vous avez rencontré un problème ? Écrivez-moi : [adrienmel@gmail.com](mailto:adrienmel@gmail.com).
+
+**English:** free multi-account email app for Android, without ads or trackers, available in English and French. Feature requests and bug reports are welcome: adrienmel@gmail.com. [User guide](https://courrier-adrien.github.io/courrier/mode-emploi-android-en.html) · [Privacy policy](https://courrier-adrien.github.io/courrier/confidentialite-android-en.html)
